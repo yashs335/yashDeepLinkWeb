@@ -1,0 +1,10 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.example.deep_link_demo",
+        "sha256_cert_fingerprints": [
+          "CC:86:44:19:B9:9C:7A:43:05:4F:41:0A:A4:9A:14:97:74:BC:23:94:DD:68:3D:12:E1:74:A4:C4:60:5A:A1:8E"
+        ]
+      }
+    }]
